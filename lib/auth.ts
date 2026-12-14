@@ -102,7 +102,9 @@ export const authOptions: NextAuthOptions = {
       return session;
     },
   },
-  secret: process.env.NEXTAUTH_SECRET || "travel-compass-secret-key-production-safeguard-2026",
+  // Never ship a hard-coded fallback: anyone reading the repo could forge sessions.
+  // Set NEXTAUTH_SECRET (or AUTH_SECRET) in Vercel → Project → Settings → Environment Variables.
+  secret: process.env.NEXTAUTH_SECRET || process.env.AUTH_SECRET,
 };
 
 /**

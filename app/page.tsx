@@ -11,7 +11,7 @@ import Footer from "@/components/Footer";
 
 export default function HomePage() {
   return (
-    <div className="relative min-h-screen bg-gradient-to-b from-sky-50 via-pink-50/20 to-white text-slate-900 overflow-x-hidden selection:bg-sky-400/30 selection:text-slate-900">
+    <div className="relative min-h-screen bg-gradient-to-b from-sky-50 via-pink-50/20 to-white text-slate-900 overflow-x-clip selection:bg-sky-400/30 selection:text-slate-900">
       {/* Fixed Luxury Navigation Bar */}
       <Navbar />
 
